@@ -1,0 +1,20 @@
+ACCURATE PREDICTION SYSTEM - 11 MONTH FORECAST
+==================================================
+Final MAPE: 3.49%
+Grade: GOOD
+Test Samples: 17
+Future Predictions: 11
+
+2024 PREDICTIONS:
+------------------------------
+January 2024: 19,746.51 (-1.9%)
+February 2024: 19,367.30 (-1.9%)
+March 2024: 18,995.37 (-1.9%)
+April 2024: 18,630.58 (-1.9%)
+May 2024: 18,272.80 (-1.9%)
+June 2024: 17,921.89 (-1.9%)
+July 2024: 17,577.72 (-1.9%)
+August 2024: 17,240.16 (-1.9%)
+September 2024: 16,909.08 (-1.9%)
+October 2024: 16,584.35 (-1.9%)
+November 2024: 16,265.87 (-1.9%)

@@ -1,0 +1,6 @@
+ACCURATE PREDICTION SYSTEM - PERFORMANCE SUMMARY
+==================================================
+Final MAPE: 3.28%
+Grade: GOOD
+Test Samples: 17
+Future Predictions: 6

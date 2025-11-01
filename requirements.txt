@@ -1,0 +1,38 @@
+# ============================
+# AI-Driven NIFTY 50 Stock Market Prediction Using Agentic Intelligence
+# ============================
+
+# Core Libraries
+numpy
+pandas
+matplotlib
+seaborn
+
+# Sentiment Analysis
+textblob
+vaderSentiment
+
+# Technical Indicators
+pandas_ta
+
+# Machine Learning
+scikit-learn
+
+# Deep Learning (LSTM)
+tensorflow
+keras
+
+# Agentic AI / Orchestration (optional)
+langchain
+openai
+
+# Utilities
+tqdm
+joblib
+
+# Jupyter Environment
+notebook
+ipykernel
+
+# Visualization Enhancements (optional)
+plotly
